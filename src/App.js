@@ -6,13 +6,13 @@ import AddItem from './components/AddItem';
 import TodoItems from './components/TodoItems';
 import WelcomMessage from './components/WelcomMessage';
 function App() {
-  const dummyItems=[
-    {name: 'item1', date: '2024-01-01'},
-    {name: 'item2', date: '2024-01-02'},
-    {name: 'item3', date: '2024-01-03'},
-    {name: 'item4', date: '2024-01-04'},
-    {name: 'item5', date: '2024-01-05'},
-  ]
+const dummyItems = [
+  { name: 'Buy Groceries', date: '2025-12-28' },
+  { name: 'React Project Meeting', date: '2025-12-29' },
+  { name: 'Gym Workout', date: '2025-12-30' },
+  { name: 'Pay Electricity Bill', date: '2025-12-31' },
+  { name: 'New Year Celebration', date: '2025-01-01' }, 
+];
   const [todoItems,setTodoItems]=useState(
 dummyItems
   );
